@@ -5,7 +5,7 @@
     "test": "jest",
     "build": "tsc",
     "dev:server": "tsx watch -r tsconfig-paths/register src/shared/infra/http/server.ts",
-    "typeorm": "typeorm-ts-node-commonjs -r tsconfig-paths/register",
+    "typeorm": "node -r tsconfig-paths/register ./node_modules/typeorm/cli-ts-node-commonjs.js",
     "dev:debug": "node --inspect-brk=9229 --import tsx src/server.ts",
     "lint": "eslint src",
     "lint:fix": "eslint src --fix",
