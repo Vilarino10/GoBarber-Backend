@@ -4553,6 +4553,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"nodemailer@npm:^10.6.2":
+  version: 10.6.2
+  resolution: "nodemailer@npm:10.6.2"
+  checksum: 10c0/10fa68112e6095e76da2591c46ee9af0011004cdd992502d4d31033973709a1049146c4257306911aafbbada52c91540c415d5cce191a8f5ebee028d6a88087d
+  languageName: node
+  linkType: hard
+
 "nopt@npm:^10.0.0":
   version: 10.0.1
   resolution: "nopt@npm:10.0.1"
@@ -4964,6 +4971,7 @@ __metadata:
     jest: "npm:^30.5.2"
     jsonwebtoken: "npm:^9.0.3"
     multer: "npm:^2.2.0"
+    nodemailer: "npm:^10.6.2"
     pg: "npm:^8.23.0"
     prettier: "npm:3.9.6"
     reflect-metadata: "npm:^0.2.2"

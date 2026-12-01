@@ -12,11 +12,11 @@ class UserToken {
   @PrimaryGeneratedColumn('uuid')
   id: string;
 
-  @Column()
+  @Column({ type: 'uuid' })
   @Generated('uuid')
   token: string;
 
-  @Column()
+  @Column({ type: 'uuid' })
   user_id: string;
 
   @CreateDateColumn()
