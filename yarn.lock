@@ -4968,6 +4968,7 @@ __metadata:
     eslint-config-prettier: "npm:10.1.8"
     express: "npm:^5.2.1"
     globals: "npm:^17.9.0"
+    handlebars: "npm:^4.7.10"
     jest: "npm:^30.5.2"
     jsonwebtoken: "npm:^9.0.3"
     multer: "npm:^2.2.0"
