@@ -1,7 +1,10 @@
 import User from '../entities/User';
 
+import { Not } from 'typeorm';
+
 import IUsersRepository from '@modules/users/repositories/IUsersRepository';
 import ICreateUserDTO from '@modules/users/dtos/ICreateUserDTO';
+import IFindAllProvidersDTO from '@modules/users/dtos/IFindAllProvidersDTO';
 
 import AppDataSource from '@shared/infra/typeorm/data-source';
 
@@ -22,6 +25,24 @@ const UsersRepository = ormRepository.extend({
     });
 
     return findUser || undefined;
+  },
+
+  async findAllProviders({
+    except_user_id,
+  }: IFindAllProvidersDTO): Promise<User[]> {
+    let users: User[];
+
+    if (except_user_id) {
+      users = await this.find({
+        where: {
+          id: Not(except_user_id),
+        },
+      });
+    } else {
+      users = await this.find();
+    }
+
+    return users;
   },
 
   async create(data: ICreateUserDTO): Promise<User> {
