@@ -64,10 +64,12 @@ const AppointmentsRepository = ormRepository.extend({
 
   async create({
     provider_id,
+    user_id,
     date,
   }: ICreateAppointmentDTO): Promise<Appointment> {
     const appointment = ormRepository.create({
       provider_id,
+      user_id,
       date,
     });
 
