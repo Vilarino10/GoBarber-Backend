@@ -18,6 +18,7 @@
     "date-fns": "^4.4.0",
     "express": "^5.2.1",
     "handlebars": "^4.7.10",
+    "mongodb": "^7.10.0",
     "multer": "^2.2.0",
     "nodemailer": "^10.6.2",
     "pg": "^8.23.0",

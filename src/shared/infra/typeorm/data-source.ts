@@ -5,6 +5,7 @@ import Appointment from '@modules/appointments/infra/typeorm/entities/Appointmen
 import User from '@modules/users/infra/typeorm/entities/User';
 import UserToken from '@modules/users/infra/typeorm/entities/UserToken';
 
+//PostgreSQL
 const AppDataSource = new DataSource({
   type: 'postgres',
   host: 'localhost',
@@ -19,5 +20,17 @@ const AppDataSource = new DataSource({
   entities: [Appointment, User, UserToken],
   migrations: ['./src/shared/infra/typeorm/migrations/*.ts'],
 });
+
+//MongoDB
+const MongoDataSource = new DataSource({
+  type: 'mongodb',
+  host: 'localhost',
+  port: 27017,
+  database: 'gobarber',
+  synchronize: false,
+  entities: [],
+});
+
+export { AppDataSource, MongoDataSource };
 
 export default AppDataSource;
