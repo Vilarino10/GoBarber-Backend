@@ -13,13 +13,13 @@ class Notification {
   @ObjectIdColumn()
   id: ObjectId;
 
-  @Column()
+  @Column('string')
   content: string;
 
   @Column('uuid')
   recipient_id: string;
 
-  @Column({ default: false })
+  @Column({ type: 'boolean', default: false })
   read: boolean;
 
   @CreateDateColumn()

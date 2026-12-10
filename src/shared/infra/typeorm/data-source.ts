@@ -5,6 +5,8 @@ import Appointment from '@modules/appointments/infra/typeorm/entities/Appointmen
 import User from '@modules/users/infra/typeorm/entities/User';
 import UserToken from '@modules/users/infra/typeorm/entities/UserToken';
 
+import Notification from '@modules/notifications/infra/typeorm/schemas/Notification';
+
 //PostgreSQL
 const AppDataSource = new DataSource({
   type: 'postgres',
@@ -28,7 +30,7 @@ const MongoDataSource = new DataSource({
   port: 27017,
   database: 'gobarber',
   synchronize: false,
-  entities: [],
+  entities: [Notification],
 });
 
 export { AppDataSource, MongoDataSource };
