@@ -2,14 +2,20 @@ import { SignOptions } from 'jsonwebtoken';
 
 interface AuthConfig {
   jwt: {
-    secret: 'd9eb35cd611f5f4bfeebd74d6468ee0d';
+    secret: string;
     expiresIn: NonNullable<SignOptions['expiresIn']>;
   };
 }
 
+const appSecret = process.env.APP_SECRET;
+
+if (!appSecret) {
+  throw new Error('APP_SECRET is not defined');
+}
+
 const authConfig: AuthConfig = {
   jwt: {
-    secret: 'd9eb35cd611f5f4bfeebd74d6468ee0d',
+    secret: appSecret,
     expiresIn: '1d',
   },
 };

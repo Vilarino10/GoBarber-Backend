@@ -8,6 +8,8 @@
 
     "types": ["node", "jest"],
 
+    "allowJs": true,
+
     "paths": {
       "@modules/*": ["modules/*"],
       "@config/*": ["config/*"],
