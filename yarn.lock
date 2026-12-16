@@ -5021,6 +5021,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"mime@npm:^4.1.2":
+  version: 4.1.2
+  resolution: "mime@npm:4.1.2"
+  bin:
+    mime: bin/cli.js
+  checksum: 10c0/fb135a0a9b6350d823fa04400816fbe164085bcd1f7b116d88e3659c2cebe08d38d33603b46a3793a2ebd44569e0aa43189c383f6f90371c19d5f0daf309e90a
+  languageName: node
+  linkType: hard
+
 "mimic-fn@npm:^2.1.0":
   version: 2.1.0
   resolution: "mimic-fn@npm:2.1.0"
@@ -5654,6 +5663,7 @@ __metadata:
     handlebars: "npm:^4.7.10"
     jest: "npm:^30.5.2"
     jsonwebtoken: "npm:^9.0.3"
+    mime: "npm:^4.1.2"
     mongodb: "npm:^7.10.0"
     multer: "npm:^2.2.0"
     nodemailer: "npm:^10.6.2"
