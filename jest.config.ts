@@ -7,6 +7,8 @@ const config: Config = {
 
   testMatch: ['**/*.spec.ts'],
 
+  setupFiles: ['<rootDir>/src/config/tests/setup.ts'],
+
   collectCoverage: true,
   collectCoverageFrom: ['<rootDir>/src/modules/**/services/*.ts'],
   coverageDirectory: 'coverage',

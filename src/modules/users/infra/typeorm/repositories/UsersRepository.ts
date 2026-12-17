@@ -35,11 +35,16 @@ const UsersRepository = ormRepository.extend({
     if (except_user_id) {
       users = await this.find({
         where: {
+          provider: true,
           id: Not(except_user_id),
         },
       });
     } else {
-      users = await this.find();
+      users = await this.find({
+        where: {
+          provider: true,
+        },
+      });
     }
 
     return users;

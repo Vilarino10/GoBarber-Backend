@@ -20,6 +20,9 @@ class User {
   @Column('varchar')
   email: string;
 
+  @Column('boolean', { default: false })
+  provider: boolean;
+
   @Column('varchar')
   avatar: string;
 
